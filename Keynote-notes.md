@@ -1,9 +1,9 @@
 Wednesday Morning:
 Vids: velocityconf.com/videos
 
-NR at scale:
-* NR Skin in the game = Release tools (Release) + SRE embedded with PD (Runbooks) + On call incident training (Incident management)
-* Teams should own their own deploys, runbooks and on-call. That includes #IMS training. #velocityconf
+New Relic talk about operating at scale:
+* NR definition for Skin in the game = Release tools (Deploy) + SRE/DevOps embedded with PD (Runbooks) + On call incident training (Incident management)
+* Post from velocityconf.com for this talk: Teams should own their own deploys, runbooks and on-call. That includes #IMS training. #velocityconfca
 
 Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 * Resilience = sustained adaptability
@@ -19,3 +19,7 @@ Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 
 "My Cloud makes pretty pictures":
 * Grafana 3 will include Snap from Intel, for easy, quick dashboarding - has PI looked at it, and how does it compare in Wavefront?
+
+"Papers we love":
+* Github
+[Github](https://github.com/randommood/velocity2016)
