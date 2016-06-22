@@ -13,5 +13,6 @@ Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 
 "Containers will not fix broken culture" - Bridget Kromhout from Pivotal:
 * Containers as boundary objects to overcome the wall of confusion between Dev and Ops
+![Wall of Confusion](https://github.com/szoellner/Velocity-2016/blob/master/wall_of_confusion.jpg)
 * Conway's law applies
 * Going from monolith to micro services means every outage is like a murder mystery
