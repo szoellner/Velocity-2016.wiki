@@ -15,4 +15,6 @@ Like a car, a platform is a compilation of a number of components
 Platform - Cloud Foundry - cloudfoundry.org<br>
 Scheduler - Kubernetes - kubernetes.io
 
+Container scheduling gives 5 of 6 of the above, just not Log aggregation
+
 
