@@ -1,2 +1,3 @@
 # Welcome to the Velocity-2016 wiki!
-## [Keynotes/Lightening talks](https://github.com/szoellner/Velocity-2016/wiki/Keynote-notes)
+### [Keynotes/Lightening talks](https://github.com/szoellner/Velocity-2016/wiki/Keynote-notes)
+### [Continuous Delivery, State of DevOps Report](https://github.com/szoellner/Velocity-2016/wiki/DevOps:-Continuous-delivery,-security,-and-lean-management-make-your-IT-and-business-better)
