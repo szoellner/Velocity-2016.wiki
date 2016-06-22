@@ -8,7 +8,7 @@ NR at scale:
 Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 * Resilience = sustained adaptability
 * "The mythical man-month" - Brooks
-* See Doug's picture ![Poised to Deploy](https://github.com/szoellner/Velocity-2016/blob/master/poised_to_deploy.jpg)
+* Poised to Deploy ![Poised to Deploy](https://github.com/szoellner/Velocity-2016/blob/master/poised_to_deploy.jpg)
 * Look for the presentation
 
 "Containers will not fix broken culture" - Bridget Kromhout from Pivotal:
