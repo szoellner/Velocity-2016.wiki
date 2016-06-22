@@ -21,4 +21,6 @@ Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 * Grafana 3 will include Snap from Intel, for easy, quick dashboarding - has PI looked at it, and how does it compare in Wavefront?
 
 "Papers we love":
+* Failure detection in distributed systems
 * [Github](https://github.com/randommood/velocity2016)
+
