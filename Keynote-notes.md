@@ -4,7 +4,7 @@ Vids: velocityconf.com/videos
 New Relic talk about operating at scale:
 * Post from velocityconf.com for this talk: Teams should own their own deploys, runbooks and on-call. That includes #IMS training. #velocityconfca
 * NR definition for the above:
-* * Skin in the game = Release tools (Deploy) + SRE/DevOps embedded with PD (Runbooks) + On call incident training (Incident management)
+ **Skin in the game = **Release tools (Deploy) + SRE/DevOps embedded with PD (Runbooks) + On call incident training (Incident management)
 
 Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 * Resilience = sustained adaptability
