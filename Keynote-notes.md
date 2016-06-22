@@ -10,3 +10,8 @@ Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 * "The mythical man-month" - Brooks
 * See Doug's picture ![Poised to Deploy](https://github.com/szoellner/Velocity-2016/blob/master/poised_to_deploy.jpg)
 * Look for the presentation
+
+"Containers will not fix broken culture" - Bridget Kromhout from Pivotal:
+* Containers as boundary objects to overcome the wall of confusion between Dev and Ops
+* Conway's law applies
+* Going from monolith to micro services means every outage is like a murder mystery
