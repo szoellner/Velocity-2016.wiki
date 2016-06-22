@@ -1,7 +1,6 @@
-Platform Haiku:
-* "Here is my source code, Run it in the cloud for me, I do not care how"
+Platform Haiku: "Here is my source code, Run it in the cloud for me, I do not care how"
 
-Find Casey at caseywest.com, @casewest
+Find Casey at caseywest.com, @caseywest
 
 6 characteristics of operationally mature prod env:
 * Dynamic DNS, routing, load balancing - can't wait for hours/days for requests to be fulfilled
@@ -13,9 +12,9 @@ Find Casey at caseywest.com, @casewest
 
 Like a car, a platform is a compilation of a number of components
 
-Platform - Cloud Foundry - cloudfoundry.org<br>
-Scheduler - Kubernetes - kubernetes.io
+Structured Platform - Cloud Foundry - cloudfoundry.org<br>
+Container Scheduler - Kubernetes - kubernetes.io.  Just a scheduler, need to create Docker container first
 
 Container scheduling gives 5 of 6 of the above, just not Log aggregation
 
-
+Platform (Cloud Foundry example) will build container and run container, and has a container scheduler as part of platform
