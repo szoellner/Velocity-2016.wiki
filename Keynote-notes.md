@@ -16,3 +16,6 @@ Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 ![Wall of Confusion](https://github.com/szoellner/Velocity-2016/blob/master/wall_of_confusion.jpg)
 * Conway's law applies
 * Going from monolith to micro services means every outage is like a murder mystery
+
+"My Cloud makes pretty pictures":
+* Grafana 3 will include Snap from Intel, for easy, quick dashboarding - has PI looked at it, and how does it compare in Wavefront?
