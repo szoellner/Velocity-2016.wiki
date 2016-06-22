@@ -12,7 +12,7 @@ Platform Haiku:
 
 Like a car, a platform is a compilation of a number of components
 
-Platform - Cloud Foundry - cloudfoundry.org
+Platform - Cloud Foundry - cloudfoundry.org<br>
 Scheduler - Kubernetes - kubernetes.io
 
 
