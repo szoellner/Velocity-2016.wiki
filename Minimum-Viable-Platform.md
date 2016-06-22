@@ -1,6 +1,7 @@
 Platform Haiku:
 * "Here is my source code, Run it in the cloud for me, I do not care how"
-* caseywest.com
+
+Find Casey at caseywest.com, @casewest
 
 6 characteristics of operationally mature prod env:
 * Dynamic DNS, routing, load balancing - can't wait for hours/days for requests to be fulfilled
