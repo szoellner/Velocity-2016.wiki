@@ -25,3 +25,5 @@ Dr. Richad Cook, OSU - SNAFU catcher "Poised to Deploy":
 * Failure detection in distributed systems
 * [Github](https://github.com/randommood/velocity2016)
 
+"DDOS Emotions" Fastly:
+* Outages don't fix themselves, if you don't fix something nothing has been fixed
