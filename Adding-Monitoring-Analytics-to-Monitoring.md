@@ -2,7 +2,7 @@ Signal to Noise Ratio = true positive/false positive = wanted alarms/unwanted al
 
 Analytics Ecosystem: Data -> Analytics -> Results -> Context -> Policy for action -> Feedback to Data to continue the loop
 
-[Machine Learning Libraries](http://www.mln.io/resources/periodic-table)<br>
+[Machine Learning Libraries](http://www.mln.io/resources/periodic-table) - Periodic Table below<br>
 ![Machine Learning Language Table](https://github.com/szoellner/Velocity-2016/blob/master/20160623_133452.jpg)
 
 Context increases with groupings (associations of information pieces)
