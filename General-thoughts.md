@@ -6,3 +6,5 @@ Signal FX basically uses collectd as their agent, and allows integration from ot
 
 I need to better understand containers, schedulers, platforms better and how they can/should be used
 
+What tools are we using or should we be using for measuring web performance (not just RUM)?  [W3C Working Group](https://github.com/w3c/web-performance) and [Home Page](http://w3.org/.webperf)
+
