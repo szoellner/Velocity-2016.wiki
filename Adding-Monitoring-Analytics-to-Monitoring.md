@@ -1,0 +1,13 @@
+Signal to Noise Ratio = true positive/false positive = wanted alarms/unwanted alarms
+
+Analytics Ecosystem: Data -> Analytics -> Results -> Context -> Policy for action -> Feedback to Data to continue the loop
+
+[Machine Learning Libraries](http://www.mln.io/resources/periodic-table)
+
+Context increases with groupings (associations of information pieces)
+
+Policy consists of: scope, conditions, actions
+* Action could include an API call to get more information
+
+"Mean Difference Analytic" - need to look this up and learn more, came up in LinkedIn Luminol talk and this one
+
