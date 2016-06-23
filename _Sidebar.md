@@ -3,3 +3,4 @@
 [Free Resources](http://conferences.oreilly.com/velocity/devops-web-performance-ca/public/content/resources)<br>
 [Cloud.gov](https://cloud.gov/)<br>
 [Trike threat modeling](http://octotrike.org/home.shtml)<br>
+[Conference Slides](http://conferences.oreilly.com/velocity/devops-web-performance-ca/public/schedule/proceedings)<br>
