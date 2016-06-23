@@ -11,4 +11,5 @@ Policy consists of: scope, conditions, actions
 * Action could include an API call to get more information
 
 "Mean Difference Analytic" - need to look this up and learn more, came up in LinkedIn Luminol talk and this one
+![Mean Difference Analytics](https://github.com/szoellner/Velocity-2016/blob/master/Analytics.jpg)
 
