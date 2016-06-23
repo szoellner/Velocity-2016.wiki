@@ -4,3 +4,4 @@
 [Cloud.gov](https://cloud.gov/)<br>
 [Trike threat modeling](http://octotrike.org/home.shtml)<br>
 [Conference Slides](http://conferences.oreilly.com/velocity/devops-web-performance-ca/public/schedule/proceedings)<br>
+[Poised to Deploy](https://www.oreilly.com/ideas/poised-to-deploy-the-c-suite-and-adaptive-capacity)<br>
